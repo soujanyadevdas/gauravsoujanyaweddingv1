@@ -282,7 +282,7 @@ body {
 /* Card */
 
 .page2-image {
-    width: min(150vw, 960px);
+    width: min(75vw, 750px);
     display: block;
 
     /* transform: translateY(80px) scale(.96); */
@@ -613,6 +613,7 @@ body.fadeOut {
     .title {
 
         font-size: 2.0rem;
+        font-weight: 800;
 
     }
 
@@ -620,7 +621,7 @@ body.fadeOut {
     .bride-name {
 
         font-size: 3rem;
-
+        font-weight: 600;
     }
 
     .parents {
@@ -632,11 +633,24 @@ body.fadeOut {
     .with {
 
         font-size: 2rem;
-
         letter-spacing: 4px;
 
     }
 
+    .last-page {
+        font-size: 1.5rem;
+        font-weight: 600;
+        font-family: 'Allura', cursive;
+        animation: fadeUp 1s .4s both;
+    }
+
+}
+
+.last-page {
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: 'Allura', cursive;
+    animation: fadeUp 1s .4s both;
 }
 
 /* Soft cream overlay */
@@ -679,7 +693,7 @@ body.fadeOut {
     font-size: 22px;
     letter-spacing: 2px;
     margin-bottom: 30px;
-    font-weight: 700;
+    font-weight: 900;
 }
 
 .quote1 {
@@ -1052,10 +1066,13 @@ body.fadeOut {
 
     .date {
         font-family: 'Cormorant Garamond', serif;
-        font-size: 12px;
+        /* font-size: 12px; */
         letter-spacing: 2px;
         margin-bottom: 30px;
-        font-weight: 500;
+        /* font-weight: 800; */
+
+        font-size: 1.0rem;
+        font-weight: 800;
         /* width: 200px;
         text-align: justify; */
     }
@@ -1066,7 +1083,7 @@ body.fadeOut {
         /* line-height: 1.3; */
         width: 90%;
         margin: 0 auto;
-        font-weight: 500;
+        font-weight: 600;
         /* width: 200px; */
         /* text-align: justify; */
         text-align: center;
@@ -1165,7 +1182,7 @@ body.fadeOut {
 
     position: absolute;
 
-    top: 130px;
+    top: 120px;
     left: 52px;
     right: 52px;
     bottom: 48px;
@@ -1180,6 +1197,20 @@ body.fadeOut {
     color: #F7EAD5;
     font-family: "Cormorant Garamond", serif;
     font-size: 16px;
+
+    text-align: center;
+
+    /* line-height: 1.3; */
+}
+
+.event-name {
+
+    color: #F7EAD5;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+
+    font-weight: 700;
+    margin-bottom: 10px;
 
     text-align: center;
 
@@ -1256,6 +1287,18 @@ body.fadeOut {
 
     }
 
+    .event-name {
+
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #F7EAD5;
+        font-family: "Cormorant Garamond", serif;
+
+        text-align: center;
+
+    }
+
     .event-image {
 
         width: 130px;
@@ -1289,6 +1332,20 @@ body.fadeOut {
 
     }
 
+    .card-content {
+
+        position: absolute;
+
+        top: 105px;
+        left: 52px;
+        right: 52px;
+        bottom: 48px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
 }
 
 /* Mobile */
@@ -1304,7 +1361,7 @@ body.fadeOut {
     }
 
     .page2-image {
-        width: 150vw;
+        width: 111vw;
         /* Increase from 120vw */
         max-width: none;
         height: auto;
@@ -1328,6 +1385,40 @@ body.fadeOut {
     align-items: center;
 
     /* overflow: hidden; */
+
+}
+
+.page9 {
+
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+
+    background: url("last4.png") center center/cover no-repeat;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    /* overflow: hidden; */
+
+}
+
+.page9-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    color: #7C1521;
+
+    width: 90%;
+    margin-top: -400px;
 
 }
 
@@ -1360,6 +1451,38 @@ body.fadeOut {
         align-items: center;
         overflow: hidden;
         object-fit: contain;
+    }
+
+    .page9 {
+        width: 100vw;
+        min-height: 100vh;
+        background-image: url("last4.png");
+        background-size: 140%;
+        background-position: center center;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        object-fit: contain;
+    }
+
+    .page9-content {
+
+        position: relative;
+
+        z-index: 2;
+
+        text-align: center;
+
+        color: #7C1521;
+
+        width: 90%;
+        margin-top: -400px;
+        font-size: 12px;
+        font-family: 'Cormorant Garamond', serif;
+        /* padding: 0 18px; */
+
     }
 }
 
